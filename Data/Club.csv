@@ -1,0 +1,682 @@
+﻿ClubID,ClubName,LeagueID
+1,1. FC Heidenheim 1846,47
+2,1. FC Kaiserslautern,51
+3,1. FC Köln,16
+4,1. FC Magdeburg,51
+5,1. FC Nürnberg,47
+6,1. FC Saarbrücken,51
+7,1. FC Union Berlin,16
+8,1. FSV Mainz 05,16
+9,Aalborg BK,11
+10,Aalesunds FK,24
+11,Aarhus GF,11
+12,Aberdeen,33
+13,Abha Club,32
+14,AC Ajaccio,46
+15,AC Horsens,11
+16,AC Mineros de Guayana,43
+17,AC Monza,48
+18,Academica Clinceni,30
+19,Accrington Stanley,50
+20,AD Alcorcón,49
+21,Adelaide United,2
+22,ADO Den Haag,18
+23,AEK Athens,17
+24,AFC Wimbledon,50
+25,AIK,36
+26,AJ Auxerre,46
+27,Ajax,18
+28,Al Adalah,32
+29,Al Ahli,32
+30,Al Ain FC,39
+31,Al Faisaly,32
+32,Al Fateh,32
+33,Al Fayha,32
+34,Al Hazem,32
+35,Al Hilal,32
+36,Al Ittihad,32
+37,Al Nassr,32
+38,Al Raed,32
+39,Al Shabab,32
+40,Al Taawoun,32
+41,Al Wehda,32
+42,Alanyaspor,38
+43,Albacete BP,49
+44,Alianza Lima,26
+45,Always Ready,22
+46,América de Cali,8
+47,Amiens SC,46
+48,Angers SCO,15
+49,Antalyaspor,38
+50,Aragua FC,43
+51,Argentinos Juniors,1
+52,Arsenal,13
+53,Arsenal de Sarandí,1
+54,AS Monaco,15
+55,AS Nancy Lorraine,46
+56,AS Saint-Étienne,15
+57,Aston Villa,13
+58,Astra Giurgiu,30
+59,Atalanta,19
+60,Athletic Club de Bilbao,35
+61,Atiker Konyaspor,38
+62,Atlanta United,42
+63,Atlético Clube Goianiense,5
+64,Atlético de San Luis,23
+65,Atlético Madrid,35
+66,Atlético Mineiro,5
+67,Atlético Nacional,8
+68,Atlético Tucumán,1
+69,Audax Italiano,6
+70,AZ Alkmaar,18
+71,Bahia,5
+72,Barcelona Sporting Club,12
+73,Barnsley,45
+74,Barrow,52
+75,Bayer 04 Leverkusen,16
+76,Bayern München II,51
+77,BB Erzurumspor,38
+78,Beerschot AC,4
+79,Beijing Sinobo Guoan FC,7
+80,Benevento,19
+81,Beşiktaş JK,38
+82,Birmingham City,45
+83,BK Häcken,36
+84,Blackburn Rovers,45
+85,Blackpool,50
+86,Boavista FC,28
+87,Boca Juniors,1
+88,Bohemian FC,29
+89,Bologna,19
+90,Bolton Wanderers,52
+91,Borussia Dortmund,16
+92,Borussia Mönchengladbach,16
+93,Botafogo,5
+94,Bournemouth,45
+95,Bradford City,52
+96,Brentford,45
+97,Brescia,48
+98,Brighton & Hove Albion,13
+99,Brisbane Roar,2
+100,Bristol City,45
+101,Bristol Rovers,50
+102,Brøndby IF,11
+103,BSC Young Boys,37
+104,Burnley,13
+105,Burton Albion,50
+106,Busan IPark,21
+107,C.D. Castellón,49
+108,CA Osasuna,35
+109,Cádiz CF,35
+110,Cagliari,19
+111,Cambridge United,52
+112,Caracas FC,43
+113,Cardiff City,45
+114,Carlisle United,52
+115,Çaykur Rizespor,38
+116,CD Huachipato,6
+117,CD Leganés,49
+118,CD Lugo,49
+119,CD Mirandés,49
+120,CD Nacional,28
+121,CD Tenerife,49
+122,CD Tondela,28
+123,CE Sabadell FC,49
+124,Ceará Sporting Club,5
+125,Celtic,33
+126,Central Coast Mariners,2
+127,Central Córdoba,1
+128,Centro Atlético Fénix,41
+129,Cerezo Osaka,20
+130,CF Fuenlabrada,49
+131,CFR Cluj,30
+132,Chamois Niortais Football Club,46
+133,Charlton Athletic,50
+134,Chelsea,13
+135,Cheltenham Town,52
+136,Chicago Fire,42
+137,Chievo Verona,48
+138,Chindia Târgovişte,30
+139,Chongqing Dangdai Lifan FC SWM Team,7
+140,Clermont Foot 63,46
+141,Club América,23
+142,Club Athletico Paranaense,5
+143,Club Atlas,23
+144,Club Atlético Aldosivi,1
+145,Club Atlético Banfield,1
+146,Club Atlético Colón,1
+147,Club Atlético Grau,26
+148,Club Atlético Huracán,1
+149,Club Atlético Lanús,1
+150,Club Atlético Talleres,1
+151,Club Atlético Tigre,44
+152,Club Blooming,22
+153,Club Bolívar,22
+154,Club Brugge KV,4
+155,Club Guaraní,25
+156,Club León,23
+157,Club Libertad,25
+158,Club Necaxa,23
+159,Club Plaza Colonia,41
+160,Club Tijuana,23
+161,Clube Sport Marítimo,28
+162,Colchester United,52
+163,Colo-Colo,6
+164,Colorado Rapids,42
+165,Columbus Crew SC,42
+166,Coquimbo Unido,6
+167,Coritiba,5
+168,Cork City,29
+169,Coventry City,45
+170,Cracovia,27
+171,Crawley Town,52
+172,Crewe Alexandra,50
+173,Crotone,19
+174,Cruz Azul,23
+175,Crystal Palace,13
+176,Cusco FC,26
+177,Daegu FC,21
+178,Dalian YiFang FC,7
+179,Damac FC,32
+180,DC United,42
+181,Defensa y Justicia,1
+182,Delfín SC,12
+183,Denizlispor,38
+184,Deportivo Alavés,35
+185,Deportivo Binacional,26
+186,Deportivo Cali,8
+187,Deportivo Pasto,8
+188,Deportivo Toluca,23
+189,Derby County,45
+190,Derry City,29
+191,Dijon FCO,15
+192,Dinamo Bucureşti,30
+193,Dinamo Zagreb,9
+194,Djurgårdens IF,36
+195,Doncaster Rovers,50
+196,DSC Arminia Bielefeld,16
+197,Dundalk,29
+198,Dundee United,33
+199,Dynamo Kyiv,40
+200,Eintracht Braunschweig,47
+201,Eintracht Frankfurt,16
+202,El Nacional,12
+203,Elche CF,35
+204,Emelec,12
+205,Empoli,48
+206,En Avant de Guingamp,46
+207,ESTAC Troyes,46
+208,Estudiantes de La Plata,1
+209,Estudiantes de Mérida,43
+210,Ettifaq FC,32
+211,Everton,13
+212,Exeter City,52
+213,Falkenbergs FF,36
+214,Famalicão,28
+215,Farense,28
+216,Fatih Karagümrük S.K.,38
+217,FC Admira Wacker Mödling,3
+218,FC Argeș,30
+219,FC Augsburg,16
+220,FC Barcelona,35
+221,FC Basel 1893,37
+222,FC Bayern München,16
+223,FC Botoşani,30
+224,FC Cartagena,49
+225,FC Chambly Oise,46
+226,FC Cincinnati,42
+227,FC Dallas,42
+228,FC Emmen,18
+229,FC Erzgebirge Aue,47
+230,FC Girondins de Bordeaux,15
+231,FC Groningen,18
+232,FC Hansa Rostock,51
+233,FC Hermannstadt,30
+234,FC Ingolstadt 04,51
+235,FC Juárez,23
+236,FC København,11
+237,FC Lausanne-Sport,37
+238,FC Lorient,15
+239,FC Lugano,37
+240,FC Luzern,37
+241,FC Metz,15
+242,FC Midtjylland,11
+243,FC Nantes,15
+244,FC Nordsjælland,11
+245,FC Paços de Ferreira,28
+246,FC Porto,28
+247,FC Red Bull Salzburg,3
+248,FC Schalke 04,16
+249,FC Seoul,21
+250,FC Sion,37
+251,FC Sochaux-Montbéliard,46
+252,FC St. Gallen,37
+253,FC St. Pauli,47
+254,FC Tokyo,20
+255,FC Twente,18
+256,FC Utrecht,18
+257,FC Vaduz,37
+258,FC Viitorul,30
+259,FC Voluntari,30
+260,FC Würzburger Kickers,47
+261,FC Zürich,37
+262,FCSB (Steaua),30
+263,Fenerbahçe SK,38
+264,Feyenoord,18
+265,Finn Harps,29
+266,Fiorentina,19
+267,FK Austria Wien,3
+268,FK Bodø/Glimt,24
+269,FK Haugesund,24
+270,Flamengo,5
+271,Fleetwood Town,50
+272,Fluminense,5
+273,Forest Green Rovers,52
+274,Fortaleza,5
+275,Fortuna Düsseldorf,47
+276,Fortuna Sittard,18
+277,FSV Zwickau,51
+278,Fulham,13
+279,Galatasaray SK,38
+280,Gamba Osaka,20
+281,Gangwon FC,21
+282,Gaz Metan Mediaş,30
+283,Gazişehir Gaziantep F.K.,38
+284,Gençlerbirliği SK,38
+285,Genoa,19
+286,Getafe CF,35
+287,Gil Vicente FC,28
+288,Gillingham,50
+289,Gimnasia y Esgrima La Plata,1
+290,Girona FC,49
+291,Godoy Cruz,1
+292,Goiás,5
+293,Górnik Zabrze,27
+294,Göztepe SK,38
+295,Granada CF,35
+296,Grêmio,5
+297,Grenoble Foot 38,46
+298,Grimsby Town,52
+299,Guadalajara,23
+300,Guangzhou Evergrande Taobao FC,7
+301,Guangzhou R&F FC,7
+302,GwangJu FC,21
+303,Hallescher FC,51
+304,Hamburger SV,47
+305,Hamilton Academical FC,33
+306,Hammarby IF,36
+307,Hannover 96,47
+308,Harrogate Town,52
+309,Hatayspor,38
+310,Hebei China Fortune FC,7
+311,Hellas Verona,19
+312,Helsingborgs IF,36
+313,Henan Jianye FC,7
+314,Heracles Almelo,18
+315,Hertha BSC,16
+316,Hibernian,33
+317,HJK Helsinki,14
+318,Hokkaido Consadole Sapporo,20
+319,Holstein Kiel,47
+320,Houston Dynamo,42
+321,Huddersfield Town,45
+322,Hull City,50
+323,IF Elfsborg,36
+324,IFK Göteborg,36
+325,IFK Norrköping,36
+326,IK Sirius,36
+327,IK Start,24
+328,Incheon United FC,21
+329,Independiente,1
+330,Independiente del Valle,12
+331,Independiente Medellín,8
+332,Inter,19
+333,Inter Miami,42
+334,Internacional,5
+335,Ipswich Town,50
+336,Jagiellonia Białystok,27
+337,Jeonbuk Hyundai Motors,21
+338,Jiangsu Suning FC,7
+339,Jorge Wilstermann,22
+340,Junior FC,8
+341,Juventus,19
+342,KAA Gent,4
+343,Kaizer Chiefs,34
+344,Kalmar FF,36
+345,Karlsruher SC,47
+346,KAS Eupen,4
+347,Kashima Antlers,20
+348,Kashiwa Reysol,20
+349,Kasimpaşa SK,38
+350,Kawasaki Frontale,20
+351,Kayserispor,38
+352,KFC Uerdingen 05,51
+353,Kilmarnock,33
+354,KRC Genk,4
+355,Kristiansund BK,24
+356,KSV Cercle Brugge,4
+357,KV Kortrijk,4
+358,KV Mechelen,4
+359,KV Oostende,4
+360,La Berrichonne de Châteauroux,46
+361,LA Galaxy,42
+362,LASK Linz,3
+363,Lazio,19
+364,LDU Quito,12
+365,Le Havre AC,46
+366,Lecce,48
+367,Lech Poznań,27
+368,Lechia Gdańsk,27
+369,Leeds United,13
+370,Legia Warszawa,27
+371,Leicester City,13
+372,Levante UD,35
+373,Leyton Orient,52
+374,Lincoln City,50
+375,Liverpool,13
+376,Liverpool Fútbol Club,41
+377,Livingston FC,33
+378,Llaneros de Guanare,43
+379,Lokomotiv Moscow,31
+380,Los Angeles FC,42
+381,LOSC Lille,15
+382,Luton Town,45
+383,Lyngby BK,11
+384,Macarthur FC,2
+385,Málaga CF,49
+386,Malmö FF,36
+387,Manchester City,13
+388,Manchester United,13
+389,Mansfield Town,52
+390,Mazatlán FC,23
+391,Medipol Başakşehir FK,38
+392,Melbourne City FC,2
+393,Melbourne Victory,2
+394,Melgar FBC,26
+395,Middlesbrough,45
+396,Milan,19
+397,Millonarios FC,8
+398,Millwall,45
+399,Milton Keynes Dons,50
+400,Minnesota United FC,42
+401,Mjällby AIF,36
+402,Mjøndalen IF,24
+403,MKE Ankaragücü,38
+404,Molde FK,24
+405,Monterrey,23
+406,Montpellier HSC,15
+407,Montreal Impact,42
+408,Morecambe,52
+409,Moreirense FC,28
+410,Motherwell,33
+411,MSV Duisburg,51
+412,Nacional Asunción,25
+413,Nacional de Montevideo,41
+414,Nacional Potosí,22
+415,Nagoya Grampus,20
+416,Napoli,19
+417,Nashville SC,42
+418,New England Revolution,42
+419,New York City FC,42
+420,New York Red Bulls,42
+421,Newcastle Jets,2
+422,Newcastle United,13
+423,Newell's Old Boys,1
+424,Newport County,52
+425,Nîmes Olympique,15
+426,Northampton Town,50
+427,Norwich City,45
+428,Nottingham Forest,45
+429,Oceânico FC,5
+430,Odds BK,24
+431,Odense Boldklub,11
+432,OGC Nice,15
+433,Oita Trinita,20
+434,Oldham Athletic,52
+435,Olimpia Asunción,25
+436,Olympiacos CFP,17
+437,Olympique de Marseille,15
+438,Olympique Lyonnais,15
+439,Örebro SK,36
+440,Oriente Petrolero,22
+441,Orlando City SC,42
+442,Orlando Pirates,34
+443,Os Belenenses,28
+444,Östersunds FK,36
+445,Oud-Heverlee Leuven,4
+446,Oxford United,50
+447,Pachuca,23
+448,Palmeiras,5
+449,Panathinaikos FC,17
+450,PAOK,17
+451,Paris FC,46
+452,Paris Saint-Germain,15
+453,Parma,19
+454,Patronato,1
+455,Pau FC,46
+456,PEC Zwolle,18
+457,Peñarol,41
+458,Perth Glory,2
+459,Peterborough United,50
+460,PFC CSKA Moscow,31
+461,Philadelphia Union,42
+462,Piast Gliwice,27
+463,Plymouth Argyle,50
+464,Podbeskidzie Bielsko-Biała,27
+465,Pogoń Szczecin,27
+466,Pohang Steelers,21
+467,Politehnica Iaşi,30
+468,Port Vale,52
+469,Portimonense SC,28
+470,Portland Timbers,42
+471,Portsmouth,50
+472,Preston North End,45
+473,PSV,18
+474,Puebla FC,23
+475,Qingdao Huanghai F.C.,7
+476,Queens Park Rangers,45
+477,Querétaro,23
+478,Racing Club,1
+479,Racing Club de Lens,15
+480,Raków Częstochowa,27
+481,Randers FC,11
+482,Rangers FC,33
+483,Rayo Vallecano,49
+484,RB Leipzig,16
+485,RC Celta,35
+486,RC Strasbourg Alsace,15
+487,RCD Espanyol,49
+488,RCD Mallorca,49
+489,Reading,45
+490,Real Betis,35
+491,Real Madrid,35
+492,Real Oviedo,49
+493,Real Salt Lake,42
+494,Real Sociedad,35
+495,Real Sporting de Gijón,49
+496,Real Valladolid CF,35
+497,Real Zaragoza,49
+498,Rio Ave FC,28
+499,River Plate,1
+500,River Plate Asunción,25
+501,River Plate Montevideo,41
+502,RKC Waalwijk,18
+503,Rochdale,50
+504,Rodez Aveyron Football,46
+505,Roma,19
+506,Rosario Central,1
+507,Rosenborg BK,24
+508,Ross County FC,33
+509,Rotherham United,45
+510,Royal Antwerp FC,4
+511,Royal Excel Mouscron,4
+512,RSC Anderlecht,4
+513,Sagan Tosu,20
+514,Salford City,52
+515,Sampdoria,19
+516,San Jose Earthquakes,42
+517,San Lorenzo de Almagro,1
+518,Sandefjord Fotball,24
+519,Sanfrecce Hiroshima,20
+520,Sangju Sangmu FC,21
+521,Santa Clara,28
+522,Santos,5
+523,Santos Laguna,23
+524,São Paulo,5
+525,Sarpsborg 08 FF,24
+526,Sassuolo,19
+527,SC Braga,28
+528,SC Freiburg,16
+529,SC Heerenveen,18
+530,SC Paderborn 07,47
+531,SC Verl,51
+532,SCR Altach,3
+533,Scunthorpe United,52
+534,SD Aucas,12
+535,SD Eibar,35
+536,SD Huesca,35
+537,SD Ponferradina,49
+538,Seattle Sounders FC,42
+539,Seongnam FC,21
+540,Sepsi OSK,30
+541,Servette FC,37
+542,Sevilla FC,35
+543,SG Dynamo Dresden,51
+544,Shakhtar Donetsk,40
+545,Shamrock Rovers,29
+546,Shandong Luneng TaiShan FC,7
+547,Shanghai Greenland Shenhua FC,7
+548,Shanghai SIPG FC,7
+549,Sheffield United,13
+550,Sheffield Wednesday,45
+551,Shelbourne FC,29
+552,Shenzhen FC,7
+553,Shijiazhuang Ever Bright F.C.,7
+554,Shimizu S-Pulse,20
+555,Shonan Bellmare,20
+556,Shrewsbury,50
+557,Sint-Truidense VV,4
+558,Sivasspor,38
+559,SK Brann,24
+560,SK Rapid Wien,3
+561,SK Slavia Praha,10
+562,SK Sturm Graz,3
+563,SKN St. Pölten,3
+564,SL Benfica,28
+565,Śląsk Wrocław,27
+566,Sligo Rovers,29
+567,Sol de América,25
+568,SønderjyskE,11
+569,Southampton,13
+570,Southend United,52
+571,SPAL,48
+572,Sparta Praha,10
+573,Sparta Rotterdam,18
+574,Spartak Moscow,31
+575,Spezia,19
+576,Sport Huancayo,26
+577,Sporting CP,28
+578,Sporting de Charleroi,4
+579,Sporting Kansas City,42
+580,Sportivo Luqueño,25
+581,SpVgg Greuther Fürth,47
+582,SpVgg Unterhaching,51
+583,SSV Jahn Regensburg,47
+584,St. Johnstone FC,33
+585,St. Mirren,33
+586,St. Patrick's Athletic,29
+587,Stabæk Fotball,24
+588,Stade Brestois 29,15
+589,Stade de Reims,15
+590,Stade Malherbe Caen,46
+591,Stade Rennais FC,15
+592,Stal Mielec,27
+593,Standard de Liège,4
+594,Stevenage,52
+595,Stoke City,45
+596,Strømsgodset IF,24
+597,Sunderland,50
+598,Suwon Samsung Bluewings,21
+599,SV Darmstadt 98,47
+600,SV Meppen,51
+601,SV Ried,3
+602,SV Sandhausen,47
+603,SV Waldhof Mannheim,51
+604,SV Wehen Wiesbaden,51
+605,SV Werder Bremen,16
+606,SV Zulte-Waregem,4
+607,Swansea City,45
+608,Swindon Town,50
+609,Sydney FC,2
+610,Tianjin TEDA FC,7
+611,Tigres U.A.N.L.,23
+612,Torino,19
+613,Toronto FC,42
+614,Tottenham Hotspur,13
+615,Toulouse Football Club,46
+616,Trabzonspor,38
+617,Tranmere Rovers,52
+618,TSG 1899 Hoffenheim,16
+619,TSV 1860 München,51
+620,TSV Hartberg,3
+621,Türkgücü München,51
+622,U.N.A.M.,23
+623,UD Almería,49
+624,UD Las Palmas,49
+625,UD Logroñés,49
+626,Udinese,19
+627,Ulsan Hyundai FC,21
+628,Unión de Santa Fe,1
+629,Unión La Calera,6
+630,Universidad Católica,6
+631,Universidad Católica del Ecuador,12
+632,Universitatea Craiova,30
+633,Urawa Red Diamonds,20
+634,USL Dunkerque,46
+635,UTA Arad,30
+636,Valencia CF,35
+637,Valenciennes FC,46
+638,Vålerenga Fotball,24
+639,Vancouver Whitecaps FC,42
+640,Varbergs BoIS,36
+641,Vasco da Gama,5
+642,Vegalta Sendai,20
+643,Vejle Boldklub,11
+644,Vélez Sarsfield,1
+645,VfB Lübeck,51
+646,VfB Stuttgart,16
+647,VfL Bochum 1848,47
+648,VfL Osnabrück,47
+649,VfL Wolfsburg,16
+650,Viking FK,24
+651,Viktoria Köln,51
+652,Viktoria Plzeň,10
+653,Villarreal CF,35
+654,Vissel Kobe,20
+655,Vitesse,18
+656,Vitória Guimarães,28
+657,VVV-Venlo,18
+658,Waasland-Beveren,4
+659,Walsall,52
+660,Warta Poznań,27
+661,Waterford FC,29
+662,Watford,45
+663,Wellington Phoenix,2
+664,West Bromwich Albion,13
+665,West Ham United,13
+666,Western Sydney Wanderers,2
+667,Western United FC,2
+668,Wigan Athletic,50
+669,Willem II,18
+670,Wisła Kraków,27
+671,Wisła Płock,27
+672,Wolfsberger AC,3
+673,Wolverhampton Wanderers,13
+674,WSG Tirol,3
+675,Wuhan Zall,7
+676,Wycombe Wanderers,45
+677,Yeni Malatyaspor,38
+678,Yokohama F. Marinos,20
+679,Yokohama FC,20
+680,Zagłębie Lubin,27
+681,Zamora FC,43
